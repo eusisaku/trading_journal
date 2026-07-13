@@ -1,0 +1,13 @@
+- `[/]` Create folder structure
+- `[x]` `requirements.txt`
+- `[x]` `database.py` (SQLite setup)
+- `[x]` `models.py` (CRUD operations)
+- `[x]` `utils/validators.py`
+- `[x]` `utils/screenshot.py`
+- `[x]` `utils/exporters.py`
+- `[x]` `gui/main_window.py`
+- `[x]` `gui/add_edit_form.py`
+- `[x]` `gui/dashboard.py`
+- `[x]` `gui/table_view.py`
+- `[x]` `main.py`
+- `[x]` Testing & Verification
